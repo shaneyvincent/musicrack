@@ -23,7 +23,7 @@ small{display:block;font-size:13px;margin-top:14px}
 figcaption{justify-content:center;gap:8px 14px;font-size:13px}.motion{text-decoration:underline;text-underline-offset:4px;color:#272c30}
 .hardware{width:min(100%,430px,55vh);min-width:270px;filter:drop-shadow(0px 15px 18px #0b162628);user-select:none}
 .deck,.bar{width:100%;border-radius:2%;overflow:hidden}.deck{position:relative;aspect-ratio:752/908;margin-top:1px}.deck img{width:100%}
-.vinyl{position:absolute;inset:0;pointer-events:none;background:url('deck.jpg?v=2') center/100% 100% no-repeat;transform-origin:50% 66.96%;clip-path:circle(29.15% at 50% 66.96%);will-change:transform}
+.vinyl{position:absolute;inset:0;pointer-events:none;background:url('deck.jpg?v=2') center/100% 100% no-repeat;transform-origin:50% 66.85%;clip-path:circle(29.45% at 50% 66.85%);-webkit-mask-image:radial-gradient(circle closest-side at 50% 66.85%,transparent 58%,#000 59%);mask-image:radial-gradient(circle closest-side at 50% 66.85%,transparent 58%,#000 59%);will-change:transform}
 .wheel,.transport{position:absolute;border-radius:50%;touch-action:none}.wheel{width:65%;height:54%;left:17.5%;top:39.9%;cursor:grab}.wheel:active{cursor:grabbing}.transport{width:15%;height:12%;left:0;bottom:7%}
 .bird{width:min(100%,465px);overflow:hidden;border-radius:7%;background:var(--shy);box-shadow:0 14px 32px #08364b13}
 .bird svg{width:100%}.flight,.plop{transform-box:fill-box;transform-origin:center}.plop{transform-origin:50% 90%}
