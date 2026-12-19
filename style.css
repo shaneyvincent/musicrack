@@ -21,10 +21,13 @@ p{font-size:clamp(17px,1.5vw,20px);max-width:40ch;line-height:1.5;margin:17px 0;
 small{display:block;font-size:13px;margin-top:14px}
 .demo{display:grid;justify-items:center;gap:21px;min-width:0}
 figcaption{justify-content:center;gap:8px 14px;font-size:13px}.motion{text-decoration:underline;text-underline-offset:4px;color:#272c30}
-.hardware{width:min(100%,430px,55vh);min-width:270px;filter:drop-shadow(0px 15px 18px #0b162628);user-select:none}
-.deck,.bar{width:100%;border-radius:2%;overflow:hidden}.deck{position:relative;aspect-ratio:752/908;margin-top:1px}.deck img{width:100%}
-.vinyl{position:absolute;inset:0;pointer-events:none;background:url('deck.jpg?v=2') center/100% 100% no-repeat;transform-origin:50% 66.85%;clip-path:circle(29.45% at 50% 66.85%);-webkit-mask-image:radial-gradient(circle closest-side at 50% 66.85%,transparent 58%,#000 59%);mask-image:radial-gradient(circle closest-side at 50% 66.85%,transparent 58%,#000 59%);will-change:transform}
-.wheel,.transport{position:absolute;border-radius:50%;touch-action:none}.wheel{width:65%;height:54%;left:17.5%;top:39.9%;cursor:grab}.wheel:active{cursor:grabbing}.transport{width:15%;height:12%;left:0;bottom:7%}
+.hardware{width:min(100%,clamp(300px,43vh,386px));user-select:none}
+/* App area of the 1078 × 2116 Android screenshots. Leave both footer marks visible. */
+.deck,.capture{display:block;position:relative;overflow:hidden;aspect-ratio:1078/1906;border-radius:12px;background:white;box-shadow:0 0 0 1px #0c192318,0 15px 32px #0b16261c,0 3px 7px #0b16260d}
+.deck>img,.capture>img{width:100%;height:auto;position:absolute;left:0;top:-3.67261%}
+/* The center of the platter is at y = 1417px. Spin only the perforated rim. */
+.vinyl{position:absolute;inset:0;pointer-events:none;background:url("rack-041-deck.webp") 50% 33.33333%/100% auto no-repeat;transform-origin:50% 70.67156%;clip-path:circle(22.2% at 50% 70.67156%);-webkit-mask-image:radial-gradient(circle closest-side at 50% 70.67156%,transparent 51%,#000 52% 62.7%,transparent 63.3%);mask-image:radial-gradient(circle closest-side at 50% 70.67156%,transparent 51%,#000 52% 62.7%,transparent 63.3%);will-change:transform}
+.wheel,.transport{position:absolute;border-radius:50%;touch-action:none}.wheel{width:65%;aspect-ratio:1;left:17.5%;top:70.67156%;transform:translateY(-50%);cursor:grab}.wheel:active{cursor:grabbing}.transport{width:16%;aspect-ratio:1;left:1%;top:84%;transform:translateY(-50%)}
 .bird{width:min(100%,465px);overflow:hidden;border-radius:7%;background:var(--shy);box-shadow:0 14px 32px #08364b13}
 .bird svg{width:100%}.flight,.plop{transform-box:fill-box;transform-origin:center}.plop{transform-origin:50% 90%}
 @keyframes glide{0%,100%{transform:none}17%{transform:translateY(2px) rotate(4deg)}31%{transform:translateY(-7px) rotate(-5deg)}56%{transform:translateY(-3px) rotate(1deg)}75%{transform:translateY(1px)}}
@@ -34,16 +37,16 @@ figcaption{justify-content:center;gap:8px 14px;font-size:13px}.motion{text-decor
 @keyframes rail{from{opacity:0;translate:-36px 0}to{opacity:1;translate:0 0}}
 @keyframes power{0%{filter:brightness(.55)}65%{filter:brightness(1.2)}100%{filter:brightness(1)}}
 @media(prefers-reduced-motion:no-preference){
- .musicrack h1 svg>g{animation:rail .68s cubic-bezier(.16,.8,.34,1) both}.musicrack h1 svg>g+g{animation-delay:.16s}.hardware,.dropish-site h1{animation:mount .75s ease-out both}.bar{animation:power .9s .4s both}
+ .musicrack h1 svg>g{animation:rail .68s cubic-bezier(.16,.8,.34,1) both}.musicrack h1 svg>g+g{animation-delay:.16s}.hardware,.dropish-site h1{animation:mount .75s ease-out both}
 }
 .section-head{margin-bottom:30px}.tabs{gap:3px}.tabs button{padding:10px 17px;border-radius:28px}.tabs button[aria-pressed=true]{background:#16181a;color:white}
 .gallery article:not([hidden]){display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:7%;padding:36px 5%;background:#f5f7f8;border-radius:17px}
-.capture{display:grid;place-items:center;height:345px}.capture img{border-radius:6px;max-height:345px;min-width:0;box-shadow:0 8px 20px #1112}
+.capture{width:min(100%,clamp(285px,37vh,362px));justify-self:center;cursor:zoom-in}
 .explainer p{font-size:17px;max-width:36ch}details{border-bottom:1px solid var(--line);padding:19px 0}details:first-of-type{margin-top:24px}details:last-child{border:0}summary{cursor:pointer;font-size:18px}details p{font-size:16px;max-width:67ch}footer{margin-bottom:26px}.links{gap:14px 20px}
 @media(max-width:760px){
 header{padding:16px 0;gap:8px}nav{gap:13px;font-size:14px}header img{width:58px}
-.hero{grid-template-columns:1fr;gap:28px;padding:34px 0 46px}.about{display:contents}.flag{grid-row:1}h1{grid-row:2;width:176px;margin:-12px 0 -2px}.dropish-site h1{width:214px}.demo{grid-row:3;gap:14px}.hardware{width:min(90%,320px);min-width:0}.bird{width:min(88%,348px)}figcaption{font-size:12px}.about p{margin:-5px 0;max-width:unset}.action{margin:0}.cta{font-size:15px}
-.gallery article:not([hidden]){grid-template-columns:1fr;gap:24px;padding:17px}.capture{height:clamp(213px,78vw,330px)}.capture img{max-height:clamp(213px,78vw,330px)}.dropish-site .capture{height:auto}.explainer p{margin:10px 0;font-size:16px}.section-head{gap:18px;margin-bottom:18px}.tabs button{padding:9px 14px;font-size:14px}
+.hero{grid-template-columns:1fr;gap:28px;padding:34px 0 46px}.about{display:contents}.flag{grid-row:1}h1{grid-row:2;width:176px;margin:-12px 0 -2px}.dropish-site h1{width:214px}.demo{grid-row:3;gap:14px}.hardware{width:min(100%,345px)}.bird{width:min(88%,348px)}figcaption{font-size:12px}.about p{margin:-5px 0;max-width:unset}.action{margin:0}.cta{font-size:15px}
+.gallery article:not([hidden]){grid-template-columns:1fr;gap:24px;padding:17px}.capture{width:min(100%,335px)}.dropish-site .capture{height:auto}.explainer p{margin:10px 0;font-size:16px}.section-head{gap:18px;margin-bottom:18px}.tabs button{padding:9px 14px;font-size:14px}
 }
 @media(max-width:410px){body{padding:0 16px}nav{gap:10px;font-size:13px}header img{width:46px}.tabs button{padding:8px 10px}figcaption{gap:10px}}
 @media(max-width:356px){nav{font-size:12px;gap:7px}header img{width:40px}}
